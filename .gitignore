@@ -1,0 +1,160 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+*.bak
+*.backup
+*.old
+
+# LAMMPS specific files
+*.lammps
+*.dump
+*.dmp
+*.log
+*.lmp
+*.out
+*.trj
+*.xtc
+*.gro
+*.pdb
+
+# Simulation output files
+results/
+output/
+dumps/
+trajectories/
+*.dat
+*.txt
+*.xyz
+
+# Potential files (optional - track these if needed)
+*.eam
+*.eam.fs
+*.setfl
+*.table
+*.potentials/
+
+# Compiled files
+*.exe
+*.obj
+*.o
+*.so
+*.dll
+*.lib
+*.a
+
+# Logs
+*.log
+log.lammps
+*.err
+*.out
+screen.*
+stdout.*
+
+# Temporary files
+*.tmp
+*.temp
+*.cache
+*.pid
+*.seed
+
+# Environment variables
+.env
+.env.local
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+*.gz
+*.bz2
+
+# Backup folders
+backup/
+backups/
+old/
+archive/
+*.orig
+
+# Python (if using for analysis)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.pytest_cache/
+.coverage
+*.pyc
+
+# Jupyter notebooks (if used)
+.ipynb_checkpoints/
+*.ipynb
+
+# Data files (large simulation outputs)
+*.nc
+*.h5
+*.hdf5
+*.cdf
+
+# Visualization outputs
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.mp4
+*.avi
+*.mov
+
+# Make sure to keep your source files
+!*.in
+!*.lmp
+!*.md
+!*.sh
+!*.bash
+!*.py
+
+# Keep example potential files
+!example.eam
+!README.md
+
+# Restart files
+*.restart
+*.restart
+*.restart.*
+*.write_restart
+
+# Thermo files
+thermo.txt
+thermo.dat
+*.thermo
+
+# Slurm/Job output (HPC)
+*.o
+*.e
+*.pe
+slurm-*.out
+job-*.log
